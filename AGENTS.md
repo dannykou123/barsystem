@@ -77,5 +77,6 @@ For UI work, also check:
 
 - Do not commit generated artifacts such as `node_modules/`, `dist/`, coverage output, or `.superpowers/`.
 - Keep `.superpowers/` ignored.
+- At stable development milestones, run the verification commands, then commit and push the branch to `origin` so GitHub stays current.
 - Avoid unrelated refactors while implementing product requests.
 - Preserve user changes in the working tree. If a file has changes you did not make, read and work with them rather than reverting.
